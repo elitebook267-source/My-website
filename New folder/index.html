@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sosty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="banner-decor">🚩🚩🚩🚩🚩🚩🚩</div>
+
+        <div class="content-wrapper">
+            <div class="text-area">
+                <h1 class="happy-text">Happy</h1>
+                <h1 class="birthday-text">Birthday</h1>
+                <div class="date-tag">★ ২৮শে ডিসেম্বর ★</div>
+                <button class="click-btn" onclick="showWish()">Click Here Sosty ✉</button>
+            </div>
+
+            <div class="image-area">
+                <div class="photo-frame">
+                    <img src="5.jpg" alt="Sosty's Picture">
+                </div>
+                <div class="name-label">Dear Sosty</div>
+            </div>
+        </div>
+
+        <div class="balloon b1">🎈</div>
+        <div class="balloon b2">🎈</div>
+        <div class="balloon b3">🎈</div>
+        <div class="balloon b4">🎈</div>
+    </div>
+
+    <div id="wishModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeWish()">&times;</span>
+            <h2>শুভ জন্মদিন সস্তি! 🎉</h2>
+            <p>তোমার আগামী দিনগুলো অনেক অনেক আনন্দ আর সুখে ভরে উঠুক। সবসময় হাসিখুশি থেকো! 🎂🌸</p>
+        </div>
+    </div>
+
+    <script>
+        function showWish() {
+            document.getElementById("wishModal").style.display = "flex";
+        }
+        function closeWish() {
+            document.getElementById("wishModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

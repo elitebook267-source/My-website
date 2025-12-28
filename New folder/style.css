@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff0f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.main-container {
+    width: 90%;
+    max-width: 900px;
+    height: 500px;
+    background: white;
+    border-radius: 20px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    background-image: radial-gradient(#ffd1dc 1.5px, transparent 1.5px);
+    background-size: 25px 25px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.content-wrapper {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 10;
+}
+
+.banner-decor {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+}
+
+.happy-text { font-size: 50px; margin: 0; color: #444; }
+.birthday-text { font-size: 65px; margin: -10px 0 15px 0; color: #ff6b81; }
+
+.date-tag {
+    background: #ff6b81;
+    color: white;
+    padding: 6px 20px;
+    border-radius: 30px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.click-btn {
+    display: block;
+    margin-top: 20px;
+    background: #ffcbd5;
+    border: 2px solid #ff6b81;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: #c41e3a;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.click-btn:hover { background: #ff6b81; color: white; }
+
+.photo-frame {
+    width: 250px;
+    height: 250px;
+    border: 8px solid #ff6b81;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.name-label {
+    background: #ffcbd5;
+    color: #c41e3a;
+    text-align: center;
+    padding: 8px;
+    border-radius: 50px;
+    width: 180px;
+    margin: -20px auto 0;
+    position: relative;
+    border: 2px solid #ff6b81;
+    font-weight: bold;
+}
+
+/* পপ-আপ স্টাইল */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center; align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 4px solid #ff6b81;
+    animation: zoom 0.4s;
+}
+
+@keyframes zoom { from {transform: scale(0)} to {transform: scale(1)} }
+
+.close { position: absolute; right: 20px; top: 10px; cursor: pointer; font-size: 24px; color: #ff6b81; }
+
+/* বেলুন এনিমেশন */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+.balloon { position: absolute; font-size: 40px; animation: float 3s infinite ease-in-out; }
+.b1 { top: 50px; left: 30px; }
+.b2 { bottom: 50px; left: 60px; animation-delay: 1s; }
+.b3 { top: 80px; right: 40px; animation-delay: 0.5s; }
+.b4 { bottom: 80px; right: 70px; animation-delay: 1.5s; }
